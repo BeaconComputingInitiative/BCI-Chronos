@@ -5,6 +5,7 @@ Public documentation · 2026-12-12
 
 ## 2026-12-12 — Initial public documentation
 
+- Clarified the exclusive proprietary ORBIT11-derived language backend target, prohibited Qwen fallback, and documented the retirement acceptance gate; live migration remains unverified.
 - Established the public documentation repository and published the retrospective, architectural derivation, benchmark limitations and qualification status.
 - No executable code, weights or private training data released.
 

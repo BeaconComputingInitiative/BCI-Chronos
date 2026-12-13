@@ -6,6 +6,12 @@
 
 Chronos is a local-first personal intelligence and scheduling research application. It began on December 1, 2026 as a scheduler with a local Qwen assistant and evolved into a voice-driven executive assistant with approved memory, calendar review, and a responsive conversation interface.
 
+## Proprietary intelligence engine — target architecture
+
+Chronos is being developed around BCI's proprietary ORBIT11-derived native language engine. Qwen is a retired **design dependency** in the target architecture, not a permitted production backend or fallback. Actual runtime retirement is still unverified: the last available deployment evidence does not establish a completed native cutover. A native-only release must fail closed if its qualified engine is unavailable rather than silently invoking Qwen or another substitute language model.
+
+Whisper and Kokoro are separate speech-interface dependencies in the documented preview; this does not imply that those components are proprietary BCI models.
+
 ## From ORBIT11 to Chronos
 
 The original application and the native intelligence experiment are separate development tracks. The original used Qwen3-4B through llama.cpp, local Whisper recognition, Kokoro speech synthesis, FastAPI and SQLite. The native track derives a text-generation candidate from the private ORBIT11 foundation, rather than treating the existing Qwen assistant as ORBIT11.

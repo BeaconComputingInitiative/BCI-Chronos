@@ -31,3 +31,7 @@ Calendar / persistent memory / external actions: isolated or disabled
 ```
 
 The preview is a research design, not an installed system. Native-only intelligence is the target; retaining speech components in a preview does not establish native speech-model replacement. The preview must not inherit operational permissions from the earlier application. A future deployment requires explicit integration, performance and rollback qualification.
+
+## Native-only language backend contract
+
+The target backend is exclusively the BCI ORBIT11-derived native engine. No Qwen inference, fallback route, or required Qwen service/model dependency may remain in the accepted Chronos runtime. An unavailable or unqualified native backend must return an explicit HOLD/unavailable state; calendar, memory and external actions remain governed. The historical diagram is retained for provenance, not as the intended runtime. No shared system-wide model files should be deleted merely to establish Chronos independence.

@@ -14,3 +14,7 @@ Public documentation · 2026-12-12
 - Reconcile the release evidence with BCI governance; retire Qwen only after the replacement is separately authorized and qualified.
 
 These are proposed engineering steps, not committed delivery dates or claims of completed implementation.
+
+## Qwen retirement acceptance gate
+
+Mark the migration PASS if and only if the actual Chronos service and executable are identified, the native checkpoint and backend are pinned, the deployed request path is traced to native inference, Chronos starts and completes qualified GUI requests with Qwen unavailable, no active Chronos configuration or dependency invokes Qwen, failure tests confirm no fallback, and integration, performance, authorization and rollback gates pass. Preserve historical documentation; do not confuse source-text references with executable dependencies. Any missing evidence leaves the migration HOLD. A rollback to a historical Qwen-backed build is not a successful native-only deployment.

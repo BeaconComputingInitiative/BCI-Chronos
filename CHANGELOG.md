@@ -1,0 +1,28 @@
+# Chronos changelog
+
+**Beacon Computing Initiative** · Developer Seal: `CJB-DEV-2026-12`  
+Public documentation · 2026-12-12
+
+## 2026-12-12 — Initial public documentation
+
+- Established the public documentation repository and published the retrospective, architectural derivation, benchmark limitations and qualification status.
+- No executable code, weights or private training data released.
+
+## 2026-12-11 — Native research
+
+- Recovered native foundation, trained Native-02 and Native-03 decoder candidates, evaluated the adapter and ran behavior diagnostics.
+- Native integration remained HOLD; isolated GUI preview proposed.
+
+## 2026-12-03 to 2026-12-10 — Maintenance and preparation
+
+- Read-only performance audit proposed; governance separation and private corpus preparation.
+
+## 2026-12-02 — Application expansion
+
+- CH-12–14 historical live qualification; CH-15–18 rollback after missed rendering threshold.
+
+## 2026-12-01 — Project origin
+
+- Alpha scheduler, local model foundation, voice baseline, streaming conversation and visualizer.
+
+The [developer log](docs/DEVELOPER-LOG.md) is the detailed chronological record; these are historical milestones, not Git tags.

@@ -1,3 +1,4 @@
+<!-- BEACON COMPUTING INITIATIVE | Developer: Chance Joaquin Boone | Developer Seal: CJB-DEV-2026-12 -->
 # Chronos architecture
 
 **Beacon Computing Initiative** · Developer Seal: `CJB-DEV-2026-12`  
@@ -35,3 +36,7 @@ The preview is a research design, not an installed system. Native-only intellige
 ## Native-only language backend contract
 
 The target backend is exclusively the BCI ORBIT11-derived native engine. No Qwen inference, fallback route, or required Qwen service/model dependency may remain in the accepted Chronos runtime. An unavailable or unqualified native backend must return an explicit HOLD/unavailable state; calendar, memory and external actions remain governed. The historical diagram is retained for provenance, not as the intended runtime. No shared system-wide model files should be deleted merely to establish Chronos independence.
+
+## Target application boundary
+
+CHRONOS is the personal and engineering intelligence interface, not a separate foundational model architecture. It derives from ORBIT11 Unified Modular Intelligence and is intended to operate with CITADEL/FORGE through scoped workspace, memory and execution adapters. The coding and desktop interfaces remain development objectives; no production native migration is claimed.

@@ -1,10 +1,19 @@
+<!-- BEACON COMPUTING INITIATIVE | Developer: Chance Joaquin Boone | Developer Seal: CJB-DEV-2026-12 -->
 # BCI Chronos
 
 **Beacon Computing Initiative** · Developer Seal: `CJB-DEV-2026-12`  
 **Lead developer:** Chance Joaquin Boone  
 **Documentation baseline:** 2026-12-12 · Public documentation only
 
-Chronos is a local-first personal intelligence and scheduling research application. It began on December 1, 2026 as a scheduler with a local Qwen assistant and evolved into a voice-driven executive assistant with approved memory, calendar review, and a responsive conversation interface.
+Chronos is a local-first personal intelligence and software engineering assistant in research and development. It began on December 1, 2026 as a scheduler with a local Qwen assistant and evolved into a voice-driven executive assistant with approved memory, calendar review, and a responsive conversation interface.
+
+## Product direction — December 2026
+
+CHRONOS is a local-first personal intelligence and software engineering assistant derived from BCI's proprietary ORBIT11 architecture. Its intended capabilities include contextual coding assistance, voice interaction, governed persistent memory and desktop productivity. It is targeted primarily at small-to-mid-sized software development companies through CITADEL + CHRONOS. FORGE integration is a development objective, not an implemented or qualified feature. Calendar and scheduling research remains part of the application lineage.
+
+The planned coding assistant must distinguish explanation, proposed edits and authorized execution. Workspace access is scoped; changes and command execution require applicable user authorization and qualification. No silent third-party language-model fallback is permitted. The native migration remains HOLD.
+
+Related projects: [ORBIT11](https://github.com/BeaconComputingInitiative/BCI-Orbit11) (foundational intelligence) and [CITADEL](https://github.com/BeaconComputingInitiative/BCI-CITADEL) (enterprise workspace).
 
 ## Proprietary intelligence engine — target architecture
 

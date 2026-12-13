@@ -1,3 +1,4 @@
+<!-- BEACON COMPUTING INITIATIVE | Developer: Chance Joaquin Boone | Developer Seal: CJB-DEV-2026-12 -->
 # Development roadmap
 
 **Beacon Computing Initiative** · Developer Seal: `CJB-DEV-2026-12`  
@@ -18,3 +19,7 @@ These are proposed engineering steps, not committed delivery dates or claims of 
 ## Qwen retirement acceptance gate
 
 Mark the migration PASS if and only if the actual Chronos service and executable are identified, the native checkpoint and backend are pinned, the deployed request path is traced to native inference, Chronos starts and completes qualified GUI requests with Qwen unavailable, no active Chronos configuration or dependency invokes Qwen, failure tests confirm no fallback, and integration, performance, authorization and rollback gates pass. Preserve historical documentation; do not confuse source-text references with executable dependencies. Any missing evidence leaves the migration HOLD. A rollback to a historical Qwen-backed build is not a successful native-only deployment.
+
+## Applied engineering direction
+
+After native language qualification, develop repository-aware coding assistance, reviewed patch proposals, scoped FORGE workspace access, sandboxed command execution, and personalized desktop workflows. Separate capability evaluation from authorization, and verify failure, cancellation, recovery and rollback. CITADEL integration proceeds if and only if those interface and isolation gates pass.

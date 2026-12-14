@@ -3,7 +3,7 @@
 
 **Beacon Computing Initiative** · Developer Seal: `CJB-DEV-2026-12`  
 **Lead developer:** Chance Joaquin Boone  
-**Documentation baseline:** 2026-12-12 · Public documentation only
+**Documentation baseline:** 2026-12-13 · Public documentation only
 
 Chronos is a local-first personal intelligence and software engineering assistant in research and development. It began on December 1, 2026 as a scheduler with a local Qwen assistant and evolved into a voice-driven executive assistant with approved memory, calendar review, and a responsive conversation interface.
 
@@ -29,20 +29,24 @@ The frozen ORBIT11 foundation was qualified for classification and engineering c
 
 ORBIT11's current architectural direction is Unified Modular Intelligence: composable qualified abilities, dynamic composition and state loops, with separately governed execution interfaces. The older fixed seven-network topology is superseded. Chronos applies this direction by separating language generation, voice interaction, memory and calendar authorization. This is a design direction, not a claim that every ability is implemented in Chronos.
 
+## December 13 research update
+
+The Generation 11 CITADEL candidate reportedly passed 33 native integration and regression tests; full acceptance and production migration remain HOLD. CHR-TRAIN-DEV-02 trained the expanded native ORBIT11-derived decoder on 10,929 developer-assistant examples for two epochs. Held-out loss fell by 45.89% and teacher-forced token accuracy rose from 22.14% to 53.90%, but independent exact generation remained 0/12 and EOS termination regressed. A 482,423-sequence reasoning corpus was structurally prepared; an independent entailment audit reportedly agreed with all 3,000 pilot labels. Native logical reasoning training and before/after intelligence evaluation remain pending. The corpus is not released here, and commercial training rights remain under review.
+
 ## Status
 
 | Track | Last documented result |
 | --- | --- |
 | Application | CH-12–14 restored after a performance rollback; current live state unverified |
-| Native decoder | Trained research candidate; behavioral qualification failed |
+| Native decoder | DEV-02 experimental candidate; free-generation qualification HOLD |
 | Native adapter | No demonstrated gain in the selected export |
-| Native GUI | Proposed isolated preview; installation unverified |
+| Native GUI | CITADEL native integration candidate reported; complete acceptance and live binding unverified |
 | Production migration | HOLD; Qwen retirement not established |
 
 ## Documentation
 
 - [Project origin](docs/PROJECT-ORIGIN.md)
-- [Developer log — 75 entries](docs/DEVELOPER-LOG.md)
+- [Developer log — 89 entries](docs/DEVELOPER-LOG.md)
 - [ORBIT11 derivation](docs/ORBIT11-DERIVATION.md)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Unified Modular Intelligence](docs/UNIFIED-MODULAR-INTELLIGENCE.md)

@@ -1,9 +1,9 @@
 # Chronos developer log — public edition
 
 **Beacon Computing Initiative** · Developer Seal: `CJB-DEV-2026-12`  
-Public documentation · 2026-12-12
+Public documentation · 2026-12-13
 
-This edition preserves the 75 entries and historical dates of the internal retrospective (P0017/D000001/R0001). Private evidence links, source indexes and checkpoint fingerprints are omitted; private corpus references are generalized. The entries describe contemporaneous requests, packages, observations and reports, not a reconstructed Git commit history. Dates are Pacific Standard Time. Historical workstation results have not been rerun for this release.
+This edition preserves the original 75 entries and historical dates of the internal retrospective (P0017/D000001/R0001), followed by 14 entries documenting December 13 research and integration work. Private evidence links, source indexes and checkpoint fingerprints are omitted; private corpus references are generalized. The entries describe contemporaneous requests, packages, observations and reports, not a reconstructed Git commit history. Dates are Pacific Standard Time. Historical workstation results have not been rerun for this release.
 
 ## 01 · Scheduling comes first
 
@@ -504,3 +504,78 @@ The proposed research preview would use the private decoder for text, keep Whisp
 
 **2026-12-12 · Retrospective** · Review  
 The application history ends with CH-12–14 restored. The native history ends with a trained decoder, a failed behavioral probe and an unverified GUI proposal. The available records establish neither a production cutover nor retirement of Qwen.
+
+
+## 14 · Native developer-assistant specialization
+
+December 13 engineering work — reported candidate results and research packages
+
+### CHR-076 · Establish the CITADEL integration boundary
+
+**2026-12-13 · Decision / candidate report**  
+CHRONOS is the authoritative specialized intelligence development track; CITADEL consumes qualified builds. The native Generation 11 integration candidate reportedly passed 33 regression and integration tests, including bounded sequence compilation and checkpoint integrity. Complete CINT acceptance, production activation and the live model identity remain unverified. CITADEL development and CHRONOS training proceed independently.
+
+### CHR-077 · Define operational learning without live weight mutation
+
+**2026-12-13 · Architecture decision**  
+CITADEL is the origin of deployment performance evidence. The target architecture includes locally filtered, authorized ingestion, benchmark history and an autonomous maintenance controller that can initiate offline training when necessity, evidence, permissions and recovery prerequisites pass. Customer content is excluded from routine telemetry. Automatic production activation is a separate release decision. This is a design requirement, not an implemented controller.
+
+### CHR-078 · Acquire Amazon MASSIVE for assistant intent research
+
+**2026-12-13 · Dataset preparation**  
+The English source contained 16,521 annotated requests. MASSIVE supplies intent and slot supervision rather than complete assistant conversations. The initial conversion preserved source annotations, original splits and provenance; 901 records were quarantined for duplicate, conflicting, empty or privacy-review conditions.
+
+### CHR-079 · Refine the personal-assistant curriculum
+
+**2026-12-13 · Package report**  
+CHR-PER-MASSIVE-V2 retained 15,620 source records and added 15,620 rule-derived planning supplements, for 31,240 compiled sequences. The native vocabulary was 303 tokens with a 1,024-token context. Structural verification passed; independent semantic review remained outstanding. No inferred action was treated as a verified execution outcome.
+
+### CHR-080 · Reorient the corpus toward software developers
+
+**2026-12-13 · Package report**  
+CHR-DEV-MASSIVE-V3 produced 15,620 developer-assistant prompt/response pairs across 60 inherited intent categories: 10,929 train, 1,904 validation and 2,787 test. Exact normalized prompt and response duplicates were reported as zero. Project identities were separated across splits. Shared generation templates still limit semantic diversity and the independence of evaluation.
+
+### CHR-081 · Execute the native DEV-02 training experiment
+
+**2026-12-13 · Measured**  
+CHR-TRAIN-DEV-02 trained the native decoder for two epochs using the expanded 1,354,659-parameter ORBIT11-derived parent; the encoder was frozen. The run took 1,032.247 seconds and selected epoch two. The report records 42 changed tensors and unchanged frozen tensors. Training was experimental, not production admission.
+
+### CHR-082 · Quantify held-out token learning
+
+**2026-12-13 · Measured**  
+Validation loss decreased from 2.823974845 to 1.532513733 (45.73%). Test loss decreased from 2.824728438 to 1.528487242 (45.89%); teacher-forced test token accuracy increased from 22.14% to 53.90%. No complete teacher-forced test sequence matched exactly. These gains establish improved target prediction within this curriculum, not general intelligence.
+
+### CHR-083 · Detect free-generation deficiencies
+
+**2026-12-13 · Failure / diagnosis**  
+Neither parent nor candidate reproduced any of the 12 sampled targets exactly. Natural EOS termination fell from five of 12 to one of 12. Candidate outputs exhibited repetition, incorrect entity references and weak request grounding. Possible causes include conditioning, exposure bias, supervision balance and insufficient training; the experiment does not isolate the cause. Historical retention and ability classification were not run.
+
+### CHR-084 · Specify a before-and-after intelligence benchmark
+
+**2026-12-13 · Package**  
+A 60-question diagnostic was prepared: 48 automatically scored and 12 qualitative cases covering computation, software, logic, intent, diagnostics, context and language. The intended baseline is the actual CITADEL-bound checkpoint, with its lineage checked against the DEV-02 parent. The independent benchmark has not been reported as executed.
+
+### CHR-085 · Locate the reasoning sources
+
+**2026-12-13 · Source inventory**  
+Local ProofWriter OWA and CWA partitions and CLadder JSON/CSV resources were identified. Open-world reasoning was selected to distinguish true, explicitly false and unknown conclusions. Aggregate and overlapping copies were excluded from the proposed training scope. CLadder was reserved for causal evaluation rather than training.
+
+### CHR-086 · Compile the native reasoning curriculum
+
+**2026-12-13 · Package report**  
+CHR-LOGIC-V1 retained 473,983 ProofWriter question sequences (330,812 train, 48,135 validation, 95,036 test) plus 8,440 CLadder evaluation sequences, for 482,423 total. Context overflow was quarantined rather than silently truncated. Original logical premises and proof evidence were preserved. The stratified pilot contains 2,000 training, 500 validation and 500 test records drawn from the larger corpus.
+
+### CHR-087 · Independently verify source projection
+
+**2026-12-13 · Qualification report**  
+The local qualification report returned STRUCTURAL_PASS_REVIEW_HOLD and source projection independent verification PASS. It confirms the 1,024-token context ceiling and pilot counts. Split isolation covers exact normalized theory sentence multisets and source IDs, not semantic isomorphism. The report explicitly records training authorization false and semantic proof verification not run.
+
+### CHR-088 · Check the pilot conclusions independently
+
+**2026-12-13 · Audit report**  
+A subsequent pilot audit reportedly matched all 3,000 labels using explicit facts, negation and forward rule application: 2,000 training, 500 validation and 500 test. This checks entailment labels, not every original proof graph or the full corpus. Source-rights review remains outstanding.
+
+### CHR-089 · Prepare controlled reasoning training
+
+**2026-12-13 · Package / HOLD**  
+CHR-LOGIC-TRAIN-01 defines three independent arms from the same DEV-02 review checkpoint: frozen encoder, final encoder block and normalization trainable, and fully trainable encoder representation; all train the decoder and keep unused classification heads frozen. Proposed budgets are five epochs, batch four and learning rate 0.0003. Free-generation and constrained-choice accuracy, balanced class scores, proof-depth breakdowns, shuffled-input controls and retention testing distinguish learned reasoning from target prediction. Data-only checks were reported passing; native baseline inference and comparative training remain unexecuted in the reviewed evidence. Training requires explicit authorization and source-rights qualification. Production remains HOLD.

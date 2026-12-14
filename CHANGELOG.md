@@ -1,7 +1,15 @@
 # Chronos changelog
 
 **Beacon Computing Initiative** · Developer Seal: `CJB-DEV-2026-12`  
-Public documentation · 2026-12-12
+Public documentation · 2026-12-13
+
+## 2026-12-13 — Developer-assistant and reasoning research
+
+- Added CHR-076 through CHR-089 to the public developer log, preserving all original entries.
+- Recorded Generation 11 native integration candidate evidence and the CITADEL-origin telemetry and autonomous-maintenance design boundary.
+- Documented MASSIVE-derived developer-assistant curriculum and completed DEV-02 training, including loss gains and failed free-generation qualification.
+- Recorded ProofWriter/CLadder structural preparation, independent source verification, pilot entailment audit and the proposed controlled reasoning experiment.
+- Independent intelligence benchmarking, reasoning training, source-rights review and production activation remain pending. No code, weights or corpus records released.
 
 ## 2026-12-12 — Initial public documentation
 

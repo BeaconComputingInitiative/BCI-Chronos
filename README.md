@@ -26,6 +26,8 @@ Desktop IRIS and CITADEL IRIS are intended to use a governed DEMETER runtime thr
 
 ## Documentation
 
+- [Frozen graphics and voice reference baseline v1.0](docs/BCI-IRIS-BASELINE-v1.0.md) (owner-approved specification; recovery/production HOLD)
+
 - [Current IRIS architecture](docs/IRIS-ARCHITECTURE.md)
 - [Current IRIS roadmap and qualification](docs/IRIS-ROADMAP.md)
 - [Naming transition and research history](docs/IRIS-TRANSITION.md)

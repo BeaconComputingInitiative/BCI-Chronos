@@ -1,7 +1,14 @@
-# Chronos changelog
+# IRIS / historical CHRONOS changelog
 
 **Beacon Computing Initiative** · Developer Seal: `CJB-DEV-2026-12`  
 Public documentation · 2026-12-13
+
+## 2026-12-15 — IRIS graphics engineering designation
+
+- Reclassified CHRONOS as IRIS (Intelligent Rendering and Interface Systems), the dedicated graphics and interaction initiative.
+- Established DEMETER as intelligence engine and CITADEL as enterprise environment.
+- Added current architecture, roadmap and transition record; retained historical research.
+- No runtime cutover, repository settings rename, model transfer or production qualification is claimed.
 
 ## 2026-12-13 — Developer-assistant and reasoning research
 

@@ -7,6 +7,10 @@
 
 Chronos is a local-first personal intelligence and software engineering assistant in research and development. It began on December 1, 2026 as a scheduler with a local Qwen assistant and evolved into a voice-driven executive assistant with approved memory, calendar review, and a responsive conversation interface.
 
+**Official website:** [Beacon Computing Initiative](https://beaconcomputinginitiative.com/) · [Current DEMETER & IRIS research](https://beaconcomputinginitiative.com/demeter/) · [CITADEL](https://beaconcomputinginitiative.com/citadel.html)
+
+**Portfolio note (2026-12-19):** This repository preserves the earlier CHRONOS assistant and presentation-layer development record. IRIS is the successor presentation identity in the current public DEMETER research program. The dated CHRONOS architecture and qualification results below remain historical records, not claims of current production operation.
+
 ## Product direction — December 2026
 
 CHRONOS is a local-first personal intelligence and software engineering assistant derived from BCI's proprietary ORBIT11 architecture. Its intended capabilities include contextual coding assistance, voice interaction, governed persistent memory and desktop productivity. It is targeted primarily at small-to-mid-sized software development companies through CITADEL + CHRONOS. FORGE integration is a development objective, not an implemented or qualified feature. Calendar and scheduling research remains part of the application lineage.
